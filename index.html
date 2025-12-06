@@ -1,0 +1,232 @@
+http://127.0.0.1:5500/
+
+pizza-restaurant/
+│
+├── index.html
+├── menu.html
+├── about.html
+├── contact.html
+│
+└── css/
+    └── style.css
+/* ===== GLOBAL STYLES ===== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #faf7f2;
+    color: #333;
+}
+
+header {
+    background-color: #b42424;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    color: white;
+    margin: 0;
+}
+
+nav {
+    margin-top: 10px;
+}
+
+nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.container {
+    width: 80%;
+    margin: 30px auto;
+}
+
+/* ===== HOME PAGE ===== */
+.hero {
+    background: url('https://images.unsplash.com/photo-1594007654729-c7b6a4a4d0c1') no-repeat center/cover;
+    height: 300px;
+    border-radius: 10px;
+}
+
+/* ===== MENU PAGE ===== */
+.menu-item {
+    background: white;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    border-left: 6px solid #b42424;
+}
+
+/* ===== FOOTER ===== */
+footer {
+    background: #b42424;
+    text-align: center;
+    color: white;
+    padding: 10px;
+    margin-top: 40px;
+}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kayla’s Pizza - Home</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kayla’s Pizza</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <div class="hero"></div>
+
+    <h2>Welcome to Kayla’s Pizza!</h2>
+    <p>We serve the freshest, most delicious handmade pizzas in town. Family-owned since 1988.</p>
+</div>
+
+<footer>
+    <p>© 2025 Kayla’s Pizza</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kayla’s Pizza - Menu</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kayla’s Pizza</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Our Menu</h2>
+
+    <div class="menu-item">
+        <h3>Margherita Pizza — $12</h3>
+        <p>Fresh basil, mozzarella, and tomato sauce.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Pepperoni Classic — $14</h3>
+        <p>Loaded with spicy pepperoni and melted cheese.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>BBQ Chicken Pizza — $15</h3>
+        <p>Grilled chicken, BBQ sauce, and red onions.</p>
+    </div>
+
+    <div class="menu-item">
+        <h3>Veggie Supreme — $13</h3>
+        <p>Peppers, olives, mushrooms, tomatoes.</p>
+    </div>
+</div>
+
+<footer>
+    <p>© 2025 Kayla’s Pizza</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>About Kayla’s Pizza</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kayla’s Pizza</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>About Us</h2>
+    <p>Kayla’s Pizza started as a small family-owned food truck in 1988. Today, we’ve grown into one of the most loved pizza places in town.</p>
+    <p>Our mission is to bring people together with delicious, handmade, high-quality pizza.</p>
+</div>
+
+<footer>
+    <p>© 2025 Kayla’s Pizza</p>
+</footer>
+
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Contact Bella’s Pizza</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Kayla’s Pizza</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Contact Us</h2>
+
+    <p><strong>Phone:</strong> (555) 123-4567</p>
+    <p><strong>Address:</strong> 28 Pizza Lane, Flavor Town</p>
+
+    <form>
+        <label>Your Name:</label><br>
+        <input type="text" style="width: 300px;"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" style="width: 300px;"><br><br>
+
+        <label>Message:</label><br>
+        <textarea style="width: 300px; height: 100px;"></textarea><br><br>
+
+        <button type="submit">Send Message</button>
+    </form>
+</div>
+
+<footer>
+    <p>© 2025 Kayla’s Pizza</p>
+</footer>
+
+</body>
+</html>
